@@ -1,8 +1,8 @@
-Spotify Clone
+# Spotify Clone
 
 A web-based music player inspired by Spotify, built using HTML, CSS, and JavaScript.
 
-Features
+## Features
 
 - Browse multiple music playlists.
 - Play and pause songs.
@@ -13,24 +13,26 @@ Features
 - Mute and unmute functionality.
 - Dynamic playlist and song loading.
 
-Tech Stack
+## Tech Stack
 
 - HTML5
 - CSS3
 - JavaScript
 
-Project Structure
+## Project Structure
 
+```text
 Spotify-clone/
+│
 ├── css/
 ├── img/
 ├── js/
 ├── songs/
 ├── favicon.ico
 └── index.html
+```
 
-
-Getting Started
+## Getting Started
 
 1. Clone the repository.
 2. Open the project folder in VS Code.
